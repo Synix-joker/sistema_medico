@@ -82,4 +82,6 @@ require_once "includes/header.php";
     <a href="reportes.php">Reportes</a>
 </div>
 
+<!-- mejora dashboard -->
+
 <?php require_once "includes/footer.php"; ?>
